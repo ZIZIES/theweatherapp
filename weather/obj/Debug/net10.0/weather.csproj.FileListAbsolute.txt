@@ -1,0 +1,15 @@
+/workspaces/theweatherapp/weather/bin/Debug/net10.0/weather
+/workspaces/theweatherapp/weather/bin/Debug/net10.0/weather.deps.json
+/workspaces/theweatherapp/weather/bin/Debug/net10.0/weather.runtimeconfig.json
+/workspaces/theweatherapp/weather/bin/Debug/net10.0/weather.dll
+/workspaces/theweatherapp/weather/bin/Debug/net10.0/weather.pdb
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.AssemblyInfoInputs.cache
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.AssemblyInfo.cs
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.csproj.CoreCompileInputs.cache
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.sourcelink.json
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.dll
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/refint/weather.dll
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.pdb
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/weather.genruntimeconfig.cache
+/workspaces/theweatherapp/weather/obj/Debug/net10.0/ref/weather.dll
